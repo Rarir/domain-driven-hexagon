@@ -1,4 +1,4 @@
-# Domain-Driven Hexa(editing)gon
+# Domain-Driven Hexa(editing2)gon
 
 **Check out my other repositories**:
 
