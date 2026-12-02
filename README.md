@@ -1,4 +1,4 @@
-# Domain-Driven Hexagon
+# Domain-Driven Hexa(newbie's notes)gon
 
 **Check out my other repositories**:
 
