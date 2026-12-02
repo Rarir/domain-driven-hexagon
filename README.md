@@ -1,4 +1,4 @@
-# Domain-Driven Hexa(newbie's notes)gon
+# Domain-Driven Hexa(newbie's no21tes)gon
 
 **Check out my other repositories**:
 
