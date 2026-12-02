@@ -1,4 +1,4 @@
-# Domain-Driven Hexa(newbie's noewqdsa21tes)gon
+# Domain-Driven Hexa(editing3)gon
 
 **Check out my other repositories**:
 
